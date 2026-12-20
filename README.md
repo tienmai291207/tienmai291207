@@ -25,6 +25,7 @@
 ```yaml
 name:      Mai Thành Tiến
 nickname:  Panda1212
+born:      2007
 country:   Việt Nam 🇻🇳
 focus:     Web · Tool · Tự động hoá
 mindset:   Học mỗi ngày, code mỗi ngày
