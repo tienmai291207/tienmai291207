@@ -79,26 +79,6 @@
 
 <br/>
 
-<h2 align="center">🏆 Thành tích</h2>
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=tienmai291207&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=7" alt="Trophies" />
-
-</div>
-
-<br/>
-
-<h2 align="center">📈 Biểu đồ hoạt động</h2>
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=tienmai291207&theme=tokyo-night&hide_border=true&area=true&bg_color=0f0c29&color=a78bfa&line=7c3aed&point=ffffff" alt="Activity graph" />
-
-</div>
-
-<br/>
-
 <h2 align="center">💌 Liên hệ</h2>
 
 <div align="center">
