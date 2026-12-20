@@ -9,7 +9,6 @@
 <br/>
 
 [![Facebook](https://img.shields.io/badge/Facebook-Mai%20Thành%20Tiến-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/maithanhtien.2k7)
-[![Website](https://img.shields.io/badge/Website-tienmai291207.github.io-0A66C2?style=for-the-badge&logo=githubpages&logoColor=white)](https://tienmai291207.github.io)
 ![Profile views](https://komarev.com/ghpvc/?username=tienmai291207&style=for-the-badge&color=blueviolet&label=PROFILE+VIEWS)
 
 </div>
@@ -56,13 +55,6 @@ Liên hệ    : facebook.com/maithanhtien.2k7
 <img src="https://streak-stats.demolab.com?user=tienmai291207&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
 </div>
-
-## 🌐 Dự án nổi bật
-
-| Dự án | Mô tả |
-| --- | --- |
-| [tienmai291207.github.io](https://github.com/tienmai291207/tienmai291207.github.io) | Website cá nhân của Mai Thành Tiến |
-| [Setup-Termux-_Mr.CS_](https://github.com/tienmai291207/Setup-Termux-_Mr.CS_) | Script cài đặt nhanh môi trường Termux |
 
 <div align="center">
 
